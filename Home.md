@@ -10,7 +10,7 @@ The project and document is actually in progress so fell free to contribute.
 * [Install RJQ - Quick Start Guide](/ichiriac/redis-job-queue/wiki/Install)
 * Controlling the RJQ daemon
 * The command line options
-* [Configuring RJQ](/ichiriac/redis-job-queue/wiki/Configuration)
+* [Configuring RJQ](/ichiriac/redis-job-queue/wiki/Configuring-RJQ)
 * Deploy a cluster
 * Checking the queue and monitoring
 
