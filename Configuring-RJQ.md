@@ -1,10 +1,8 @@
-# Configuring RJQ
-
 The configuration is a [JSON document](http://en.wikipedia.org/wiki/JavaScript_Object_Notation) and this page describes the structure of the document.
 
 You can find a sample configuration at [`./config.json`](/ichiriac/redis-job-queue/blob/master/config.json)
 
-## The main structure 
+# The main structure 
 
 The document is an object with key / values, each value containing an configuration part :
 
@@ -22,7 +20,7 @@ The document is an object with key / values, each value containing an configurat
 }
 ```
 
-## PID :
+## PID
 
 Defines the PID filename used by the daemon to communicate avoid running twice. If this parameter is not defined, you will only can start RJQ in CLI mode.
 
@@ -87,3 +85,10 @@ The structure of a job is the following :
 }
 ```
 
+The name of the task corresponds to the name of the queue (lowercase) and the name of a function that will be executed to perform the job.
+
+The specified file is a bootstrap included by the worker that will load the task function and the right environment for your task. The file path can be absolute, or relative to the json file.
+
+The number of workers is the maximal value, if a worker is inactive during 60sec, it will be killed. The system will automatically allocate the right number of workers depending the job queue.
+
+NOTE : This syntax will be changed or simplified to enable to create generic queues and use the class auto-loading.
