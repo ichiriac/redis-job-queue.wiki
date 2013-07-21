@@ -2,7 +2,7 @@
 
 From this wiki you will find documentation on how to install and use RJQ.
 
-The project and document is actually in progress so fell free to contribute.
+The project and documentation is actually in progress so fell free to contribute.
 
 ## Sections :
 
