@@ -76,8 +76,8 @@ The structure of a job is the following :
         ...
         ,{
             "task": "nameOfTask"
-            "file": "your-bootstrap.php",
-            "workers": 8
+            ,"file": "your-bootstrap.php"
+            ,"workers": 8
         }
         ...
     ]
