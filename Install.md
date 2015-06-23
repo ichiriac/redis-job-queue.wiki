@@ -20,6 +20,7 @@ The installation provides a quick start and ready to use job queue manager :
 ```bash
   cp /etc/rjq/bin/rjq_init /etc/init.d/rjq
   ln -s /etc/init.d/rjq /usr/local/bin/rjq
+  chmod +x /etc/init.d/rjq
   sudo update-rc.d rjq defaults
 ```
 
